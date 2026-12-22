@@ -30,10 +30,9 @@ body {
   color: orange;
 }
 
-/* ขั้นตอนที่ 1-2: CSS Grid Layout แบบ Mobile-First */
 .page {
   display: grid;
-  grid-template-columns: 1fr; /* ค่าเริ่มต้น: มือถือ แสดงคอลัมน์เดียว */
+  grid-template-columns: 1fr;
   grid-template-areas:
     "header"
     "sidebar"
@@ -57,7 +56,6 @@ body {
 .page > main   { grid-area: content; }
 .page > footer { grid-area: footer; }
 
-/* ขั้นตอนที่ 4: Button Transition และ Spinner Animation */
 .btn-custom {
   background-color: #2c3e50;
   color: white;
@@ -87,15 +85,14 @@ body {
   to   { transform: rotate(360deg); }
 }
 
-/* ขั้นตอนที่ 5: ปุ่มจาก Figma (แทนที่ด้วยค่าจริงจากแผง Design ของคุณ) */
 .btn-contact {
-  width: 160px;              /* แทนด้วยค่า W จาก Figma */
-  height: 48px;              /* แทนด้วยค่า H จาก Figma */
-  background-color: #2c3e50; /* แทนด้วยค่า Fill จาก Figma */
-  color: white;              /* แทนด้วยสีตัวอักษรจาก Figma */
+  width: 160px;
+  height: 48px;
+  background-color: #2c3e50;
+  color: white;
   border: none;
-  border-radius: 6px;        /* แทนด้วยค่า Corner radius จาก Figma */
-  padding: 12px 24px;        /* แทนด้วยค่า Padding: แนวตั้ง แนวนอน จาก Figma */
-  font-size: 16px;           /* แทนด้วยขนาดตัวอักษรจาก Figma */
-  font-weight: 500;          /* แทนด้วยน้ำหนักตัวอักษรจาก Figma */
+  border-radius: 6px;    
+  padding: 12px 24px;       
+  font-size: 16px;          
+  font-weight: 500;        
 }
