@@ -3,10 +3,10 @@ function check(label, actual, expected) {
   console.log(ok ? "PASS" : "FAIL", label, ok ? "" : `ได้ ${JSON.stringify(actual)} ควรได้ ${JSON.stringify(expected)}`);
 }
 
-// A1. แปลงอุณหภูมิ
 function celsiusToFahrenheit(c) {
-  const f = c * 9 / 5 + 32;
-  return `${c}°C = ${f}°F`;
+  const fahrenheit = (c * 9 / 5) + 32;
+
+  return `${c}°C = ${fahrenheit}°F`;
 }
 
 check("A1", celsiusToFahrenheit(30), "30°C = 86°F");
